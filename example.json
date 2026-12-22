@@ -1,0 +1,18 @@
+[
+  {
+    "name": "Paved neighborhood",
+    "rainfall_mm_h": 60,
+    "area_hectares": 5,
+    "runoff_coefficient": 0.85,
+    "drain_capacity_m3_s": 0.8,
+    "blockage_fraction": 0.25
+  },
+  {
+    "name": "Greener neighborhood",
+    "rainfall_mm_h": 60,
+    "area_hectares": 5,
+    "runoff_coefficient": 0.45,
+    "drain_capacity_m3_s": 0.8,
+    "blockage_fraction": 0.25
+  }
+]
